@@ -7,12 +7,10 @@ import click
 import tqdm
 import json
 
-# Default normalization statistics (Kinetics-400), as a fallback
-# The original EchoNet-Dynamic likely uses dataset-specific stats, 
-# but Kinetics stats are a reasonable starting point for pretrained video models.
-# Values are for [0, 255] range or [0, 1]? 
-# Torchvision models usually expect [0, 1] range + normalization.
-# We will convert to [0, 1] then normalize.
+
+
+
+
 DEFAULT_MEAN = [0.43216, 0.394666, 0.37645]
 DEFAULT_STD = [0.22803, 0.22145, 0.216989]
 
@@ -220,7 +218,8 @@ def main(video, weights, out, clips):
     plt.savefig(plot_path)
     plt.close()
 
-    # Save visualization frame
+        # Save visualization frame
+    
     if video_frames is not None and len(video_frames) > 0:
         vis_frame = video_frames[0].copy()
         vis_frame = cv2.cvtColor(vis_frame, cv2.COLOR_RGB2BGR)
