@@ -1,0 +1,15 @@
+# Ignore everything in output/ except .gitkeep
+output/*
+!output/.gitkeep
+
+# Ignore weights (large files)
+weights/*.pt
+path_to_weights.pt
+
+# Ignore large videos
+*.avi
+*.mp4
+
+# Python
+__pycache__/
+*.pyc

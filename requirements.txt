@@ -1,0 +1,9 @@
+numpy
+torch
+torchvision
+opencv-python
+tqdm
+scikit-image
+sklearn
+click
+matplotlib
